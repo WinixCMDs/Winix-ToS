@@ -4,8 +4,8 @@ Official Terms of Service and Privacy Policy for **Anti-Winix**.
 
 ## Contents
 
-- Terms of Service
-- Privacy Policy
+- [Terms of Service](TERMS_OF_SERVICE.md)
+- [Privacy Policy](PRIVACY_POLICY.md)
 
 ## Purpose
 
